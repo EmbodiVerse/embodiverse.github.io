@@ -1,0 +1,151 @@
+{
+  "wallPack": {
+    "url": "./media/packs/wall/posters-7ba9219dcb8d3326.bin",
+    "bytes": 317566,
+    "entries": {
+      "./media/images/wall/E001-T301-provided-bbd791c6018fcbea.webp": {
+        "offset": 0,
+        "length": 5462
+      },
+      "./media/images/wall/E021-T302-showcase-6ea736bd91ce7bb6.webp": {
+        "offset": 5462,
+        "length": 15440
+      },
+      "./media/images/wall/E017-T301-showcase-df8b80596bc19c5a.webp": {
+        "offset": 20902,
+        "length": 21654
+      },
+      "./media/images/wall/E025-T102-showcase-c61cd4bdaddd41d6.webp": {
+        "offset": 42556,
+        "length": 27234
+      },
+      "./media/images/wall/E031-T201-showcase-16d339f78c6d580d.webp": {
+        "offset": 69790,
+        "length": 25050
+      },
+      "./media/images/wall/E042-T201-showcase-4d79a19f87ed21e4.webp": {
+        "offset": 94840,
+        "length": 11196
+      },
+      "./media/images/wall/E043-T201-provided-5067fe2e8010309e.webp": {
+        "offset": 106036,
+        "length": 8342
+      },
+      "./media/images/wall/E033-T201-showcase-df9da06e9bad986c.webp": {
+        "offset": 114378,
+        "length": 12486
+      },
+      "./media/images/wall/E036-T201-showcase-66816db5e240cc03.webp": {
+        "offset": 126864,
+        "length": 13352
+      },
+      "./media/images/wall/E047-T201-showcase-3e25fee1fd9511ef.webp": {
+        "offset": 140216,
+        "length": 6866
+      },
+      "./media/images/wall/E093-T101-showcase-ef9fe205380155a2.webp": {
+        "offset": 147082,
+        "length": 19224
+      },
+      "./media/images/wall/E078-T401-provided-925bc769044c454b.webp": {
+        "offset": 166306,
+        "length": 9358
+      },
+      "./media/images/wall/E079-T401-showcase-1a7579b435c843b9.webp": {
+        "offset": 175664,
+        "length": 36018
+      },
+      "./media/images/wall/E086-T301-showcase-ae4082ce82b9ea10.webp": {
+        "offset": 211682,
+        "length": 7082
+      },
+      "./media/images/wall/E087-T305-provided-f06dc8b468e1dd58.webp": {
+        "offset": 218764,
+        "length": 3090
+      },
+      "./media/images/wall/E091-T303-showcase-0522f3ef1e807eb8.webp": {
+        "offset": 221854,
+        "length": 9256
+      },
+      "./media/images/wall/E094-T301-showcase-aab76c33f573cec5.webp": {
+        "offset": 231110,
+        "length": 5084
+      },
+      "./media/images/wall/E074-T301-showcase-e50f0245850f987a.webp": {
+        "offset": 236194,
+        "length": 13318
+      },
+      "./media/images/wall/E107-T101-showcase-81eff9c53e646f23.webp": {
+        "offset": 249512,
+        "length": 9000
+      },
+      "./media/images/wall/E103-T102-showcase-1e9be1603e2854d1.webp": {
+        "offset": 258512,
+        "length": 23986
+      },
+      "./media/images/wall/E112-T101-provided-a0018af27a287b7f.webp": {
+        "offset": 282498,
+        "length": 5478
+      },
+      "./media/images/wall/E115-T301-showcase-7df1393bf9eafc1a.webp": {
+        "offset": 287976,
+        "length": 14540
+      },
+      "./media/images/wall/E134-T101-showcase-adcffe65ba0b1d8c.webp": {
+        "offset": 302516,
+        "length": 15050
+      }
+    }
+  },
+  "packs": [
+    {
+      "url": "./media/packs/sphere/group-0-5041f3cf372df7c5.bin",
+      "bytes": 1245908,
+      "sha256": "5041f3cf372df7c56187b3361945a1014c7710c0e2c6ea2bb06feec193ca2b04",
+      "models": 69
+    },
+    {
+      "url": "./media/packs/sphere/group-1-a22b98ddcb837fd2.bin",
+      "bytes": 1244648,
+      "sha256": "a22b98ddcb837fd2fb046627f57f90452e79f77c0c6d3e344bc7e64d59573869",
+      "models": 69
+    },
+    {
+      "url": "./media/packs/sphere/group-2-95151d5eac04e806.bin",
+      "bytes": 227964,
+      "sha256": "95151d5eac04e8065b6ebafc669a38915c4d7bb5bd429987f5cb504a9f04a1f4",
+      "models": 5
+    }
+  ],
+  "environment": {
+    "url": "./media/environments/softboxes-opening-d33ed258765fd833.hdr",
+    "bytes": 298033,
+    "transferBytes": 32326
+  },
+  "fontBytes": 48432,
+  "wall": {
+    "./media/images/wall/E001-T301-provided-bbd791c6018fcbea.webp": 5462,
+    "./media/images/wall/E021-T302-showcase-6ea736bd91ce7bb6.webp": 15440,
+    "./media/images/wall/E017-T301-showcase-df8b80596bc19c5a.webp": 21654,
+    "./media/images/wall/E025-T102-showcase-c61cd4bdaddd41d6.webp": 27234,
+    "./media/images/wall/E031-T201-showcase-16d339f78c6d580d.webp": 25050,
+    "./media/images/wall/E042-T201-showcase-4d79a19f87ed21e4.webp": 11196,
+    "./media/images/wall/E043-T201-provided-5067fe2e8010309e.webp": 8342,
+    "./media/images/wall/E033-T201-showcase-df9da06e9bad986c.webp": 12486,
+    "./media/images/wall/E036-T201-showcase-66816db5e240cc03.webp": 13352,
+    "./media/images/wall/E047-T201-showcase-3e25fee1fd9511ef.webp": 6866,
+    "./media/images/wall/E093-T101-showcase-ef9fe205380155a2.webp": 19224,
+    "./media/images/wall/E078-T401-provided-925bc769044c454b.webp": 9358,
+    "./media/images/wall/E079-T401-showcase-1a7579b435c843b9.webp": 36018,
+    "./media/images/wall/E086-T301-showcase-ae4082ce82b9ea10.webp": 7082,
+    "./media/images/wall/E087-T305-provided-f06dc8b468e1dd58.webp": 3090,
+    "./media/images/wall/E091-T303-showcase-0522f3ef1e807eb8.webp": 9256,
+    "./media/images/wall/E094-T301-showcase-aab76c33f573cec5.webp": 5084,
+    "./media/images/wall/E074-T301-showcase-e50f0245850f987a.webp": 13318,
+    "./media/images/wall/E107-T101-showcase-81eff9c53e646f23.webp": 9000,
+    "./media/images/wall/E103-T102-showcase-1e9be1603e2854d1.webp": 23986,
+    "./media/images/wall/E112-T101-provided-a0018af27a287b7f.webp": 5478,
+    "./media/images/wall/E115-T301-showcase-7df1393bf9eafc1a.webp": 14540,
+    "./media/images/wall/E134-T101-showcase-adcffe65ba0b1d8c.webp": 15050
+  }
+}

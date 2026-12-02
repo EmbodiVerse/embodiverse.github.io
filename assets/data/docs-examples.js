@@ -1,0 +1,107 @@
+"use strict";
+window.EMBODIVERSE_TASKS = [
+  {
+    "id": "E001-T201",
+    "poster": "./media/images/task-previews/E001-T201.webp?v=c8b74bf4f973",
+    "video": "./media/videos/tasks/E001-T201.mp4?v=c8b74bf4f973",
+    "title": "Scan Parcel Label",
+    "robot": "Franka Panda",
+    "category": "transport",
+    "domain": "Transport",
+    "label": "Transport",
+    "dof": "7-DOF Arm + Parallel Gripper + Conveyor",
+    "cameras": "Public RGB Streams (640×480)",
+    "description": "Run the infeed conveyor until the fixed scanner reads the parcel's QR shipping label."
+  },
+  {
+    "id": "E021-T302",
+    "poster": "./media/images/task-previews/E021-T302.webp?v=93317e42a56a",
+    "video": "./media/videos/tasks/E021-T302.mp4?v=93317e42a56a",
+    "title": "Load Dishwasher",
+    "robot": "Unitree G1 Dex3",
+    "category": "services",
+    "domain": "Services",
+    "label": "Services",
+    "dof": "Humanoid Upper Body + Dex3 Hands",
+    "cameras": "Public RGB Streams (640×480)",
+    "description": "Place the plate in the lower rack, return the rack, and close the dishwasher door."
+  },
+  {
+    "id": "E024-T101",
+    "poster": "./media/images/task-previews/E024-T101.webp?v=6d3141006c23",
+    "video": "./media/videos/tasks/E024-T101.mp4?v=6d3141006c23",
+    "title": "Stage Pup Joint",
+    "robot": "Drill Pipe Handling System",
+    "category": "engineering",
+    "domain": "Engineering",
+    "label": "Engineering",
+    "dof": "Articulated Heavy Hydraulic Manipulator",
+    "cameras": "Public RGB Streams (640×480)",
+    "description": "Move the specified NC50 pup joint from its rack into the passive socket and release it."
+  },
+  {
+    "id": "E034-T202",
+    "poster": "./media/images/task-previews/E034-T202.webp?v=0906cc889c6a",
+    "video": "./media/videos/tasks/E034-T202.mp4?v=0906cc889c6a",
+    "title": "Push Back Aircraft",
+    "robot": "Towbarless Aircraft Tractor",
+    "category": "transport",
+    "domain": "Transport",
+    "label": "Transport",
+    "dof": "All-Wheel Drive + Steering + Nose-Gear Cradle",
+    "cameras": "Public RGB Streams (640×480)",
+    "description": "Push the coupled aircraft from its stand to the handoff line and stop at the specified heading."
+  },
+  {
+    "id": "E020-T102",
+    "poster": "./media/images/task-previews/E020-T102.webp?v=95be8ed8afa9",
+    "video": "./media/videos/tasks/E020-T102.mp4?v=95be8ed8afa9",
+    "title": "Cross Drainage Channel",
+    "robot": "PhantomX Hexapod",
+    "category": "engineering",
+    "domain": "Engineering",
+    "label": "Engineering",
+    "dof": "18-DOF Six-Legged Locomotion",
+    "cameras": "Public RGB Streams (640×480)",
+    "description": "Cross the uncovered drainage channel and stop with the entire body and all six legs on the far maintenance surface."
+  },
+  {
+    "id": "E083-T401",
+    "poster": "./media/images/task-previews/E083-T401.webp?v=e3c53393f6c9",
+    "video": "./media/videos/tasks/E083-T401.mp4?v=e3c53393f6c9",
+    "title": "Harvest Apples",
+    "robot": "Ripe Robotics Eve Mk5",
+    "category": "agriculture",
+    "domain": "Agriculture",
+    "label": "Agriculture",
+    "dof": "Mobile Orchard Platform + Suction Harvester Arm",
+    "cameras": "Public RGB Streams (640×480)",
+    "description": "Detach the three ripe red apples and release them into the onboard fruit crate."
+  },
+  {
+    "id": "E089-T301",
+    "poster": "./media/images/task-previews/E089-T301.webp?v=75e367f8765a",
+    "video": "./media/videos/tasks/E089-T301.mp4?v=75e367f8765a",
+    "title": "Massage Back",
+    "robot": "Aescape Massage System",
+    "category": "services",
+    "domain": "Services",
+    "label": "Services",
+    "dof": "Dual Force-Controlled Massage Arms",
+    "cameras": "Public RGB Streams (640×480)",
+    "description": "Cover both target back regions with controlled-force massage while avoiding the spine, then lift both heads clear."
+  },
+  {
+    "id": "E113-T505",
+    "poster": "./media/images/task-previews/E113-T505.webp?v=d6a71a0fd1bc",
+    "video": "./media/videos/tasks/E113-T505.mp4?v=d6a71a0fd1bc",
+    "title": "Land In Facility Environment",
+    "robot": "Apollo Lunar Module",
+    "category": "science",
+    "domain": "Science",
+    "label": "Science",
+    "dof": "Descent Engine + RCS Thrusters",
+    "cameras": "Public RGB Streams (640×480)",
+    "description": "Choose any suitable site in terrain containing the modeled facility, land upright on all four footpads, stop all thrusters and remain stable."
+  }
+];

@@ -1,0 +1,47 @@
+/* Only the shared Home menu and page background differ from the source portal. */
+@font-face{font-family:HomeInter;src:url("../../fonts/inter.woff2") format('woff2');font-style:normal;font-weight:100 900;font-display:swap}
+html,body{background:#f8f8f5}
+.evaluate{background:transparent}
+html{scroll-padding-top:95px}
+.portal-content{padding-top:76px}
+.site-header,#mobile-nav{--paper:#f8f8f5;--white:#fff;--ink:#27282b;--muted:#73747b;--line:#deded9;--brand:#bd451c;font-family:HomeInter,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;font-size:15px;line-height:1.65;font-synthesis:none;color:var(--ink)}
+.site-header{height:76px;padding-inline:48px;display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:26px;border-bottom:1px solid var(--line);position:fixed;inset:0 0 auto;z-index:50;background:rgba(248,248,245,.94);backdrop-filter:blur(16px)}
+.site-header a,#mobile-nav a{color:inherit;text-decoration:none}
+.site-header button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;padding:2px 6px}
+.site-header .wordmark{display:flex;align-items:center;font-size:19px;font-weight:650;letter-spacing:-.7px;white-space:nowrap}
+.site-header .wordmark>span{color:var(--brand)}
+.site-header nav{display:flex;gap:27px;align-items:center;white-space:nowrap}
+.site-header nav a{font-size:14px;font-weight:500;color:#686970;transition:color .2s}
+.site-header nav a:hover,.site-header nav a.active{color:var(--brand)}
+.site-header .brand-cluster{display:flex;align-items:center;gap:12px;flex-shrink:0;justify-self:start}
+.site-header .mirros-brand-link{display:flex;align-items:center;padding-right:12px;border-right:1px solid var(--line)}
+.site-header .mirros-logo{display:block;width:72px;height:26px;object-fit:contain}
+.site-header .mirros-logo-dark{display:none}
+.site-header .menu-toggle{display:none}
+.site-header nav .nav-pending{font-size:14px;font-weight:500;color:#686970}
+.site-header .nav-pending,#mobile-nav .nav-pending{position:relative;cursor:default}
+.site-header .nav-hint,#mobile-nav .nav-hint{position:absolute;top:calc(100% + 12px);left:50%;transform:translateX(-50%);padding:6px 9px;border:1px solid var(--line);border-radius:4px;background:var(--paper);color:var(--muted);font-size:10px;font-weight:400;line-height:1.4;white-space:nowrap;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .2s}
+.site-header .nav-pending:hover>.nav-hint,.site-header .nav-pending:focus>.nav-hint{opacity:1;visibility:visible}
+#mobile-nav{position:fixed;inset:76px 0 auto;background:var(--paper);padding:22px 28px;z-index:49;box-shadow:0 15px 25px #0000000b;max-height:calc(100dvh - 76px);overflow-y:auto}
+#mobile-nav a{display:block;font-size:16px;padding:10px 0;border-bottom:1px solid var(--line)}
+#mobile-nav .nav-pending{display:flex;font-size:16px;align-items:center;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--line);color:var(--muted)}
+#mobile-nav .nav-hint{position:static;transform:none;border:0;padding:0;background:none;opacity:1;visibility:visible}
+#mobile-nav a[aria-current=page]{color:var(--brand)}
+.site-header :focus-visible,#mobile-nav :focus-visible{outline:3px solid #e46b34;outline-offset:5px}
+/* Conditions are labels rather than controls: every source board is visible. */
+.home-results .condition-pills>span.cond-pill{cursor:default}
+@media(max-width:1150px){.site-header{padding-inline:36px}.site-header nav{gap:20px}}
+@media(max-width:1150px){.site-header{display:flex;justify-content:space-between}.site-header>nav{display:none}.site-header .menu-toggle{display:flex;width:32px;height:32px;align-items:center;justify-content:center;flex-direction:column;gap:6px;border:1px solid var(--line);border-radius:4px;flex-shrink:0}.site-header .menu-toggle span{height:1px;background:var(--ink);width:13px}}
+@media(max-width:850px){.site-header{height:66px;padding-inline:24px}.portal-content{padding-top:66px}#mobile-nav{top:66px;max-height:calc(100dvh - 66px)}}
+@media(max-width:620px){.site-header{padding-inline:18px;height:64px}.site-header .wordmark{font-size:17px}.portal-content{padding-top:64px}#mobile-nav{top:64px;max-height:calc(100dvh - 64px)}}
+@media(max-width:380px){.site-header .brand-cluster{gap:9px}.site-header .mirros-brand-link{padding-right:9px}.site-header .mirros-logo{width:66px;height:24px}.site-header .wordmark{font-size:16px}}
+
+.catalog-revision-note{font-size:.8rem;line-height:1.55;color:#807069;padding-block:16px}
+.task-label{overflow-wrap:anywhere}
+
+/* Exact artwork contours from the supplied EmbodiVerse logo; copper V stays colored. */
+.embodiverse-logo { display: block; flex: none; height: auto; overflow: visible; stroke: none; }
+.site-header .wordmark .embodiverse-logo { width: 115.2px; }
+#site-footer .wordmark .embodiverse-logo { width: 142px; }
+.showroom-brand .embodiverse-logo { width: 128px; }
+@media (max-width: 620px) { .site-header .wordmark .embodiverse-logo { width: 102.25px; } }
