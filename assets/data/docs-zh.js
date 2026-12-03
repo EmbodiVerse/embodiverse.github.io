@@ -33,11 +33,11 @@ window.EMBODIVERSE_DOCS_ZH = {
         <h2 id="citations">引用</h2>
         <p>如果您的研究使用了 EmbodiVerse、EmbodiVerse-100 任务包或排行榜结果，请引用：</p>
         <div class="doc-code-block">
-          <div class="doc-code-header"><span>BibTeX · EmbodiVerse 基准</span><button type="button" class="copy-code-btn" data-copy="@article{mirros2026embodiverse,\n  title   = {{EmbodiVerse}: Benchmarking General Physical Intelligence for Open-World Embodiments},\n  author  = {EmbodiVerse Team},\n  journal = {arXiv preprint arXiv:2612.xxxxx},\n  year    = {2026}\n}">复制</button></div>
+          <div class="doc-code-header"><span>BibTeX · EmbodiVerse 基准</span><button type="button" class="copy-code-btn" data-copy="@article{mirros2026embodiverse,\n  title   = {{EmbodiVerse}: Benchmarking General Physical Intelligence for Open-World Embodiments},\n  author  = {EmbodiVerse Team},\n  journal = {arXiv preprint arXiv:2612.04362},\n  year    = {2026}\n}">复制</button></div>
           <pre><code>@article{mirros2026embodiverse,
   title   = {{EmbodiVerse}: Benchmarking General Physical Intelligence for Open-World Embodiments},
   author  = {EmbodiVerse Team},
-  journal = {arXiv preprint arXiv:2612.xxxxx},
+  journal = {arXiv preprint arXiv:2612.04362},
   year    = {2026}
 }</code></pre>
         </div>

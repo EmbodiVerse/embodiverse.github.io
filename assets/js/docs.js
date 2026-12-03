@@ -49,11 +49,11 @@
         <h2 id="citations">Citations</h2>
         <p>If you use EmbodiVerse, EmbodiVerse-100 task packages, or leaderboard results in your research, please cite:</p>
         <div class="doc-code-block">
-          <div class="doc-code-header"><span>BibTeX · EmbodiVerse Benchmark</span><button type="button" class="copy-code-btn" data-copy="@article{mirros2026embodiverse,\n  title   = {{EmbodiVerse}: Benchmarking General Physical Intelligence for Open-World Embodiments},\n  author  = {EmbodiVerse Team},\n  journal = {arXiv preprint arXiv:2612.xxxxx},\n  year    = {2026}\n}">Copy</button></div>
+          <div class="doc-code-header"><span>BibTeX · EmbodiVerse Benchmark</span><button type="button" class="copy-code-btn" data-copy="@article{mirros2026embodiverse,\n  title   = {{EmbodiVerse}: Benchmarking General Physical Intelligence for Open-World Embodiments},\n  author  = {EmbodiVerse Team},\n  journal = {arXiv preprint arXiv:2612.04362},\n  year    = {2026}\n}">Copy</button></div>
           <pre><code>@article{mirros2026embodiverse,
   title   = {{EmbodiVerse}: Benchmarking General Physical Intelligence for Open-World Embodiments},
   author  = {EmbodiVerse Team},
-  journal = {arXiv preprint arXiv:2612.xxxxx},
+  journal = {arXiv preprint arXiv:2612.04362},
   year    = {2026}
 }</code></pre>
         </div>
