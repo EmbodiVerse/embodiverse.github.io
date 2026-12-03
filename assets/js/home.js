@@ -29,13 +29,13 @@ function preloadOpening(manifest) {
 }
 
 try {
-  const catalog = import('../data/task-gallery.js?v=addc2c942b86');
+  const catalog = import('../data/task-gallery.js?v=81ca5b700f2a');
   const manifest = readData('../data/loading-manifest.json').then(text => {
     installData('embodi-loading-manifest', text);
     preloadOpening(JSON.parse(text));
   });
   await Promise.all([catalog, manifest]);
-  await import('./home-app.js?v=dd5e2253c4f2');
+  await import('./home-app.js?v=10338e74171b');
 } catch (error) {
   console.error(error);
   window.embodiLoadingError?.();

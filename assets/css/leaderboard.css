@@ -95,11 +95,11 @@
 }
 
 .board-card {
-  background: var(--surface);
-  border: 1px solid var(--line);
-  border-radius: var(--radius-lg);
+  background: transparent;
+  border: 0;
+  border-radius: 0;
   padding: 20px 22px;
-  box-shadow: var(--shadow-sm);
+  box-shadow: none;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
@@ -110,9 +110,9 @@
   align-items: center;
   justify-content: space-between;
   gap: 12px;
-  padding-bottom: 12px;
-  margin-bottom: 10px;
-  border-bottom: 1px solid var(--line);
+  padding-bottom: 10px;
+  margin-bottom: 0;
+  border-bottom: 1px solid #e2e2e2;
   font-size: 0.82rem;
   font-weight: 600;
   color: var(--muted);
@@ -229,34 +229,42 @@
 
 .model-chart-list {
   display: grid;
-  gap: 12px;
+  gap: 0;
 }
 
 .model-chart-row {
   min-width: 0;
-  padding: 14px;
-  border: 1px solid var(--line);
-  border-radius: var(--radius-md);
-  background: var(--surface-subtle);
+  padding: 7px 14px;
+  border: 0;
+  border-bottom: 1px solid #e2e2e2;
+  background: transparent;
   display: grid;
   align-items: center;
-  gap: 12px 24px;
+  gap: 8px 24px;
 }
 
 .ranking-model {
   grid-template-columns: minmax(10rem, 1.15fr) minmax(0, 3fr) minmax(4.4rem, 0.45fr);
-  transition: border-color 0.15s, background-color 0.15s;
 }
 
+.ranking-model-single,
 .taxonomy-model,
 .resource-model {
   grid-template-columns: minmax(10rem, 1.15fr) minmax(0, 3.45fr);
 }
 
-a.ranking-model:hover,
-a.ranking-model:focus-visible {
-  border-color: var(--accent);
-  background-color: var(--surface);
+.chart-rank {
+  flex-shrink: 0;
+  min-width: 2ch;
+  color: var(--muted);
+  font: 500 0.78rem/1 var(--mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.model-chart-row .company-logo {
+  border: 0;
+  border-radius: 0;
+  background: transparent;
 }
 
 .model-chart-row .ranking-name {
@@ -283,7 +291,7 @@ a.ranking-model:focus-visible {
 
 .horizontal-bars {
   display: grid;
-  gap: 5px;
+  gap: 3px;
 }
 
 .model-chart-row .horizontal-bars {
@@ -315,12 +323,8 @@ a.ranking-model:focus-visible {
   position: relative;
   align-self: stretch;
   min-height: 15px;
-  background-image: repeating-linear-gradient(
-    to right,
-    var(--line) 0 1px,
-    transparent 1px 25%
-  );
-  box-shadow: inset -1px 0 var(--line);
+  background-color: #ececec;
+  border-radius: 0 999px 999px 0;
 }
 
 .chart-bar-fill {
@@ -945,13 +949,10 @@ table.condition-matrix td {
     padding: 14px;
   }
 
-  .model-chart-list {
-    gap: 8px;
-  }
-
   .model-chart-row {
     grid-template-columns: minmax(0, 1fr) auto;
-    padding: 10px 12px;
+    padding: 7px 12px;
+    row-gap: 6px;
   }
 
   .model-chart-row .horizontal-bars,

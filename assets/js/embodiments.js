@@ -1,4 +1,4 @@
-import {benchmarkCatalog} from '../data/task-gallery.js?v=a84c1321f339';
+import {benchmarkCatalog} from '../data/task-gallery.js?v=81ca5b700f2a';
 import {createShowroom} from './showroom.js?v=fa2565ce9f52';
 import {createCatalogPreview} from './catalog-preview.js';
 const $ = (selector, root = document) => root.querySelector(selector);

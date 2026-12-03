@@ -150,7 +150,7 @@
     return horizontalBars(bars, ceiling);
   }
 
-  function modelIdentity(system) {
+  function modelIdentity(system, rank) {
     const model = data.baselines[system];
     const identity = element("div", "model-identity");
     const modelName = element("div", "ranking-name");
@@ -158,6 +158,11 @@
       element("strong", "", model.name),
       element("span", "system-meta", model.harness)
     );
+    if (rank !== undefined) {
+      const number = element("span", "chart-rank", String(rank).padStart(2, "0"));
+      number.setAttribute("aria-label", `Rank ${rank}`);
+      identity.append(number);
+    }
     identity.append(window.EVBrandLogo(model.company || system), modelName);
     return identity;
   }
@@ -165,12 +170,14 @@
   function renderRanking(rows, byLevel, general) {
     const ranking = find("home-ranking");
     const ceiling = successRateCeiling;
+    const showTotal = benchmark !== "100" && benchmark !== "500";
     find("home-ranking-scale").textContent = `Scale 0–${ceiling}%`;
 
     ranking.replaceChildren();
-    rows.forEach(({ system, metric, color }) => {
+    rows.forEach(({ system, metric, color }, index) => {
       const model = data.baselines[system];
       const card = element("div", "model-chart-row ranking-model");
+      if (!showTotal) card.classList.add("ranking-model-single");
 
       const series = general ? levels.map(level => ({
         ...level, color, name: `${model.name} · ${level.name || level.label}`, metric: measurement(byLevel[level.label], system)
@@ -178,11 +185,14 @@
         label: "", name: model.name, color, metric
       }];
 
-      const footer = element("div", "ranking-total");
-      const score = element("span", "rate", general || summaryOnly ? formatRate(metric, 1) : `${metric.successes} / ${metric.count}`);
-      footer.append(element("span", "", general || summaryOnly ? "Overall" : "Successes"), score);
-      if (general && !summaryOnly) score.title = `${metric.successes} / ${metric.count} shared task–condition pairs`;
-      card.append(modelIdentity(system), successBars(series, ceiling), footer);
+      card.append(modelIdentity(system, index + 1), successBars(series, ceiling));
+      if (showTotal) {
+        const footer = element("div", "ranking-total");
+        const score = element("span", "rate", general || summaryOnly ? formatRate(metric, 1) : `${metric.successes} / ${metric.count}`);
+        footer.append(element("span", "", general || summaryOnly ? "Overall" : "Successes"), score);
+        if (general && !summaryOnly) score.title = `${metric.successes} / ${metric.count} shared task–condition pairs`;
+        card.append(footer);
+      }
       ranking.append(card);
     });
   }
