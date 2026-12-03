@@ -460,6 +460,7 @@
 .news-body { position: relative; min-width: 0; padding-left: 22px; border-left: 1px solid var(--line); }
 .news-body::before { content: ""; position: absolute; left: -4px; top: 6px; width: 7px; height: 7px; border-radius: 50%; background: var(--accent); }
 .news-body p { margin: 0; font-size: 0.95rem; font-weight: 600; line-height: 1.55; }
+.news-body p a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
 .news-links { display: flex; flex-wrap: wrap; gap: 8px 20px; margin-top: 8px; }
 .news-links a { display: inline-flex; align-items: center; gap: 6px; color: var(--accent); font-size: 0.9rem; font-weight: 600; }
 .news-links a:hover { text-decoration: underline; }
