@@ -22,7 +22,6 @@ window.EMBODIVERSE_DISRUPTIONS_RESULTS = {
       "effort": "max"
     }
   },
-  "successRateCeiling": 70,
   "levels": [
     {
       "label": "N",

@@ -22,7 +22,6 @@ window.EMBODIVERSE_500_RESULTS = {
       "effort": "max"
     }
   },
-  "successRateCeiling": 40,
   "successRates": {
     "astra": 29.2,
     "opus": 28.6,

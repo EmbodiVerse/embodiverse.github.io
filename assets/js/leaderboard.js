@@ -111,9 +111,7 @@
     return metric.count || Number.isFinite(metric.reportedRate) ? rate(metric).toFixed(decimals) + "%" : "—";
   }
 
-  function scaleCeiling(metrics) {
-    return Math.max(10, Math.ceil(Math.max(0, ...metrics.map(rate)) / 10) * 10);
-  }
+  const successRateCeiling = 100;
 
   function modelColor(system) {
     const company = data.baselines[system].company || system;
@@ -166,9 +164,7 @@
 
   function renderRanking(rows, byLevel, general) {
     const ranking = find("home-ranking");
-    const metrics = rows.flatMap(row => general ?
-      levels.map(level => measurement(byLevel[level.label], row.system)) : [row.metric]);
-    const ceiling = data.successRateCeiling || scaleCeiling(metrics);
+    const ceiling = successRateCeiling;
     find("home-ranking-scale").textContent = `Scale 0–${ceiling}%`;
 
     ranking.replaceChildren();
@@ -295,7 +291,7 @@
         metric: measurement(summary, system)
       }))
     }));
-    const ceiling = scaleCeiling(byModel.flatMap(row => row.series.map(item => item.metric)));
+    const ceiling = successRateCeiling;
     find("home-domain-cond").textContent = `L1–L3 pooled · Scale 0–${ceiling}%`;
 
     const chart = find("home-domain-chart");

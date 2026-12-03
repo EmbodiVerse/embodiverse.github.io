@@ -1,13 +1,6 @@
 "use strict";
 window.EMBODIVERSE_100_RESULTS = {
   "baselines": {
-    "astra62": {
-      "name": "GPT-6.2 Astra",
-      "harness": "Codex CLI",
-      "harnessVersion": "0.163.0",
-      "effort": "max",
-      "company": "astra"
-    },
     "sol62": {
       "name": "GPT-6.2 Sol",
       "harness": "Codex CLI",
@@ -73,7 +66,6 @@ window.EMBODIVERSE_100_RESULTS = {
     }
   },
   "successRates": {
-    "astra62": 47.0,
     "sol62": 40.0,
     "astra": 32.0,
     "opus": 29.0,
@@ -85,11 +77,6 @@ window.EMBODIVERSE_100_RESULTS = {
     "glm": 5.0
   },
   "resourceStats": [
-    {
-      "system": "astra62",
-      "simulationTime": 180.2,
-      "apiCost": 16.46
-    },
     {
       "system": "sol62",
       "simulationTime": 144.9,
