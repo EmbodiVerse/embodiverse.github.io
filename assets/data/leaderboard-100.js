@@ -63,6 +63,11 @@ window.EMBODIVERSE_100_RESULTS = {
       "harnessVersion": "2.1.325",
       "effort": "max",
       "company": "glm"
+    },
+    "qwen": {
+      "name": "Qwen4-Max",
+      "harness": "Claude Code",
+      "effort": "max"
     }
   },
   "successRates": {
@@ -74,7 +79,8 @@ window.EMBODIVERSE_100_RESULTS = {
     "carbon": 20.0,
     "grok": 3.0,
     "deepseek": 5.0,
-    "glm": 5.0
+    "glm": 5.0,
+    "qwen": 9.0
   },
   "resourceStats": [
     {
@@ -121,6 +127,11 @@ window.EMBODIVERSE_100_RESULTS = {
       "system": "glm",
       "simulationTime": 497.3,
       "apiCost": 5.73
+    },
+    {
+      "system": "qwen",
+      "simulationTime": 506.86,
+      "apiCost": 11.84
     }
   ]
 };

@@ -36,6 +36,12 @@ window.EV_COMPANIES = {
     logo: "./media/images/companies/grok-c3db0dfaf760.svg",
     color: "#5f6368",
     bg: "rgba(95, 99, 104, 0.14)"
+  },
+  qwen: {
+    name: "Qwen",
+    logo: "./media/images/companies/qwen-5bd37a2a98f3.svg",
+    color: "#082dff",
+    bg: "rgba(8, 45, 255, 0.14)"
   }
 };
 
